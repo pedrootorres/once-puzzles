@@ -1,0 +1,1 @@
+{"version":1,"game":"zip","date":"2026-12-07","number":37,"difficulty":1,"size":6,"numbers":[[null,null,null,2,null,null],[null,9,null,10,4,3],[null,null,null,null,5,null],[1,null,null,null,7,null],[null,null,null,null,null,null],[null,null,8,null,6,null]],"walls":[{"r":1,"c":2,"side":"down"},{"r":5,"c":2,"side":"right"}]}
