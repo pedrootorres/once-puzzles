@@ -1,0 +1,1 @@
+{"version":1,"game":"tango","date":"2027-01-02","number":63,"difficulty":6,"size":6,"cells":[[null,null,null,null,null,null],[null,null,null,null,null,null],[null,null,null,null,null,null],[0,null,null,null,null,0],[null,1,1,null,null,null],[null,null,null,1,null,null]],"signs":[{"r":1,"c":2,"to":"right","same":true},{"r":4,"c":2,"to":"down","same":true}]}
